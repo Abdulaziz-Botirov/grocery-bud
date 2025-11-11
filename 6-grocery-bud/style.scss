@@ -1,0 +1,120 @@
+$darkBlue: #0f172a;
+$blue: hsl(205, 72%, 37%);
+$lightblue: hsl(205, 63%, 48%);
+$gray: hsl(210, 36%, 96%);
+$green: #10b981;
+$red: #e11d48;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: $darkBlue;
+    display: flex;
+    justify-content: center;
+}
+
+
+main {
+    background-color: white;
+    margin-top: 150px;
+    padding: 50px 24px 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.123);
+
+    h2 {
+        margin-bottom: 10px;
+    }
+
+    .alert {
+        margin-bottom: 20px;
+        font-size: 14px;
+        border-radius: 4px;
+        color: #fff;
+        display: none;
+
+        &.danger {
+            background-color: $red;
+            display: block;
+        }
+
+        &.success {
+            background-color: $green;
+            display: block;
+        }
+    }
+
+    form {
+        width: 400px;
+        max-width: 100%;
+        display: flex;
+        gap: 6px;
+        margin-bottom: 30px;
+
+        input {
+            flex: 1;
+            padding: 8px;
+            border-radius: 3px;
+            border: none;
+            background-color: hsl(210, 36%, 96%);
+        }
+
+        button {
+            padding-inline: 20px;
+            background: $blue;
+            border: none;
+            color: white;
+            border-radius: 3px;
+            cursor: pointer;
+
+            &:hover {
+                background-color: $lightblue;
+            }
+        }
+    }
+
+    .list {
+        .item {
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 5px;
+
+            h4::first-letter {
+                text-transform: uppercase;
+            }
+
+            div {
+                display: flex;
+                align-items: center;
+                gap: 15px;
+
+                span {
+
+                    svg {
+                        width: 17px;
+                        cursor: pointer;
+                        border-radius: 4px;
+                        &:hover {
+                            background-color: $darkBlue;
+                        }
+                    }
+
+                    &:nth-child(1) {
+                        color: $green;
+                    }
+
+                    &:nth-child(2) {
+                        color: $red;
+                    }
+                }
+            }
+        }
+    }
+}

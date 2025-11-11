@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #0f172a;
+  display: flex;
+  justify-content: center;
+}
+
+main {
+  background-color: white;
+  margin-top: 150px;
+  padding: 50px 24px 25px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.123);
+}
+main h2 {
+  margin-bottom: 10px;
+}
+main .alert {
+  margin-bottom: 20px;
+  font-size: 14px;
+  border-radius: 4px;
+  color: #fff;
+  display: none;
+}
+main .alert.danger {
+  background-color: #e11d48;
+  display: block;
+}
+main .alert.success {
+  background-color: #10b981;
+  display: block;
+}
+main form {
+  width: 400px;
+  max-width: 100%;
+  display: flex;
+  gap: 6px;
+  margin-bottom: 30px;
+}
+main form input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 3px;
+  border: none;
+  background-color: hsl(210deg, 36%, 96%);
+}
+main form button {
+  padding-inline: 20px;
+  background: hsl(205deg, 72%, 37%);
+  border: none;
+  color: white;
+  border-radius: 3px;
+  cursor: pointer;
+}
+main form button:hover {
+  background-color: hsl(205deg, 63%, 48%);
+}
+main .list .item {
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 5px;
+}
+main .list .item h4::first-letter {
+  text-transform: uppercase;
+}
+main .list .item div {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+main .list .item div span svg {
+  width: 17px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+main .list .item div span svg:hover {
+  background-color: #0f172a;
+}
+main .list .item div span:nth-child(1) {
+  color: #10b981;
+}
+main .list .item div span:nth-child(2) {
+  color: #e11d48;
+}/*# sourceMappingURL=style.css.map */
